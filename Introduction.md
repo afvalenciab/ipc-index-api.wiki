@@ -3,7 +3,7 @@
 Nose 
 ***
 
-`javascript
+```javascript
 const value = 'hola';
 
 function retunrTrue(){
