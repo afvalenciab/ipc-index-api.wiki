@@ -3,4 +3,10 @@
 Nose 
 ***
 
-`if (esCodifo)`
+`javascript
+const value = 'hola';
+
+function retunrTrue(){
+  return true;
+}
+`
